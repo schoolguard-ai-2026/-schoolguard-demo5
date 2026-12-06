@@ -14,7 +14,7 @@ if st.button("Kiểm tra"):
         try:
             with st.spinner("Đang phân tích..."):
                 ketqua = client.models.generate_content(
-                    model="gemini-3.7-flash",
+                    model="gemini-3.6-flash",
                     contents="Phân tích ngắn gọn nguy cơ và cách xử lý tin nhắn: " + tin
                 )
                 st.write(ketqua.text)
